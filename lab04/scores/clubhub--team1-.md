@@ -1,0 +1,1 @@
+//TODO: scores each model from 1 to 5 on each criterion (5 = fits Club Hub very well on this criterion) and commits it. Scoring alone first avoids everybody copying the loudest opinion.
