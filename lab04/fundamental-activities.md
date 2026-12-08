@@ -1,0 +1,19 @@
+# Fundamental activities · Team clubhub--team1- · v1.0 (2026-12-08)
+
+| Activity | What happens in Club Hub | Who leads (role, name) | Weeks | Artifact | Done when |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Specification** | Interview the client (TA/instructor) to clarify business rules; write user stories for event browsing, registration, 24-hour cancellation, and club approval; document requirements in the SRS and prioritize the product backlog. | Product Owner, [TSMonyrak] | 5–6 | `lab05/srs.md`, `lab05/backlog.md` | The client/TA confirms all `Must` user stories and business rules are accurate and complete. |
+| **Design and implementation** | Model the domain (`Club`, `Event`, `Student`, `Registration`) with UML diagrams; implement `RegistrationService` business logic (`registerStudent`, `cancel`, `checkIn`), CSV repositories, and the C++20 CLI front end. | Tech Lead / Developer, [pressamchara-art] | 7, 9–12 | `lab06/models.md`, `include/clubhub/`, `src/` | All planned sprint stories compile cleanly with CMake/C++20 and merge via reviewed PRs. |
+| **Validation** | Review SRS and UML models at Checkpoint 1; write GoogleTest unit and integration tests for capacity limits, duplicate prevention, and the 24-hour cancellation rule; run automated CI builds and demo the CLI at sprint reviews. | QA / Test Lead, [trommnea] | 6, 8, 9–14 | `tests/`, `.github/workflows/ci.yml`, `lab09/review-notes.md` | 100% of GoogleTest suites pass in CI and the client accepts the increment at each sprint review. |
+| **Evolution** | Incorporate feedback and new or modified user stories from Sprint 1 and Sprint 2 reviews into the backlog; refactor code and resolve defects during the hardening week; document all version changes. | Scrum Master, [DommCoding] (rotates) | 10–14 | `CHANGELOG.md`, `lab05/backlog.md` | All review feedback is triaged, hardening bug fixes are verified in CI, and the final release is tagged. |
+
+## Sub-activities and ISO/IEC/IEEE 12207 processes
+- **Specification:** Elicitation, analysis, specification, and validation of requirements · *ISO/IEC/IEEE 12207:* Stakeholder Needs and Requirements Definition, System/Software Requirements Definition.
+- **Design and implementation:** Architectural design, interface and data structure design (CSV schema), component coding, and unit integration · *ISO/IEC/IEEE 12207:* Architecture Definition, Design Definition, Implementation.
+- **Validation:** Document inspection (SRS/UML), automated unit and integration testing (GoogleTest), continuous integration checks, and client sprint demos · *ISO/IEC/IEEE 12207:* Verification, Validation.
+- **Evolution:** Change impact analysis, backlog reprioritization, defect resolution (hardening), and release documentation · *ISO/IEC/IEEE 12207:* Maintenance, Configuration Management.
+
+## Overlaps and loops
+1. **Sprint 1 Review to Specification (Weeks 10–11):** Feedback gathered during the Week 10 Sprint 1 demo (e.g., client requests displaying remaining seat counts or adjusting reminder formatting) generates new or updated user stories, looping back into **Specification** to refine the backlog before Sprint 2 begins in Week 11.
+2. **Daily Design, Implementation, and Validation (Weeks 9–12):** During Sprints 1 and 2, coding and testing happen continuously rather than sequentially—every feature branch implementing a rule in `RegistrationService` must include its corresponding GoogleTest cases and pass CI checks before peer review and merge.
+3. **Checkpoint 1 Model Refinement (Weeks 8–9):** Feedback from the Week 8 midterm checkpoint review on the UML class and sequence diagrams feeds directly back into **Design** adjustments right before Sprint 1 implementation starts in Week 9.
