@@ -5,19 +5,12 @@ Scale: 1 = fits Club Hub badly on this criterion, 5 = fits very well.
 Scale: 1 = fits Club Hub badly, 5 = fits very well.
 
 | Criterion              | Weight | Waterfall | Incremental | Scrum-style | Justification |
-
 |------------------------|-------:|----------:|------------:|------------:|---------------|
-
 | Requirements stability | 20 | 4 | 4 | 3 | Requirements may change during development, so flexibility is useful. |
-
 | Client availability    | 15 | 4 | 3 | 3 | The client has limited availability, making frequent feedback difficult. |
-
 | Team experience        | 20 | 4 | 4 | 3 | The team needs a manageable approach with clear tasks and coordination. |
-
 | Deadline (week 14)     | 25 | 3 | 4 | 4 | Gradual development and testing can help the team meet the deadline. |
-
 | Risk                   | 20 | 2 | 4 | 5 | Frequent testing helps identify problems earlier. |
-
 | **Weighted score**     | **100** | **3.45** | **3.85** | **3.65** | |                             |
 
 ## Why these weights
