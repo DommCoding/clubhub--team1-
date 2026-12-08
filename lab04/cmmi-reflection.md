@@ -1,73 +1,43 @@
 # CMMI Reflection – Team ITC clubhub--team1-
 
-## 1. Where We Are Today (Level 1 – Initial) and the Evidence
+## Where we are today (Level 1 – Initial) and the evidence
 
-Based on our team's current development activities, we believe that we are operating at **CMMI Maturity Level 1 – Initial**.
+Our team currently considers itself to be at **CMMI Maturity Level 1 (Initial)**. At this level, work can be completed, but the process is not yet fully standardized or consistently followed by every team member. We have made progress in documenting requirements, designing the system, writing code, and testing important features. However, we still need to improve how we manage and review our work throughout the project.
 
-At this level, team members complete their work through individual effort and teamwork, but the development process is not yet fully standardized or consistently measured.
+In Lab-01, we started by understanding the ITC Club Hub problem and identifying the needs of its users, including students, club leaders, organisers, and administrators. This gave our team an initial understanding of the system's purpose and expected features.
 
-Our repository provides evidence of our current software development practices. We have organized our project into different laboratory folders, including Lab 01, Lab 02, Lab 03, and Lab 04. We also use Git and GitHub to manage source code, track changes, and collaborate with other team members.
+In Lab-02, we documented six Quality Attribute Scenarios (QAS). For example, QAS-01 defines an availability target of at least 99.5% per month, while QAS-02 addresses check-in performance when 200 students arrive within 10 minutes under weak Wi-Fi conditions. These scenarios show that we are beginning to define measurable quality expectations.
 
-In Lab 02, our team created Quality Attribute Scenarios (QAS) to describe important system requirements, including availability and check-in performance. In Lab 0
+In Lab-03, we worked on privacy and implementation. The Student class protects optional phone information through SMS consent methods. We also added validation for student information and created tests for student privacy and console output. Our Git history contains commits for these implementation tasks.
 
-3, we worked on student privacy, implemented C++ source files, and created unit tests using GoogleTest.
+These examples show that our team has started using documented requirements, version control, and automated testing. However, we have not yet demonstrated that all team members consistently follow one agreed review and development process. Therefore, Level 1 is a reasonable assessment of our current maturity.
 
-These activities demonstrate that our team understands some important software engineering practices. However, we still need to improve how consistently we follow our development process. For example, we need a clear process for reviewing code, checking changes, and ensuring that documentation and tests are completed before merging work.
+## The practice area we adopt now and why
 
-Therefore, Level 1 is a reasonable informal assessment of our current process. This is a team self-assessment, not an official CMMI appraisal.
+We choose **Peer Reviews** as the CMMI practice area to adopt during Sprint 1.
 
-## 2. The Practice Area We Adopt Now and Why
+Peer reviews are important because one developer may overlook mistakes in code, requirements, or documentation. Having another team member review the work before it is merged can help us find problems earlier and improve the quality of ITC Club Hub.
 
-Our team will adopt the **Peer Reviews (PR)** practice area starting from Sprint 1 (Weeks 9–10).
+This practice is especially useful for important business rules, such as preventing duplicate registrations, checking event capacity, and enforcing the 24-hour cancellation deadline.
 
-Peer Reviews means that team members examine each other's work before accepting changes into the shared project.
+## Three actions (who, from when)
 
-We selected this practice because it helps identify mistakes early, improves code quality, and encourages communication between developers.
+1. **Review every pull request:** Starting in Sprint 1, every pull request must be reviewed by at least one other team member before it is merged. The developer who creates the pull request is responsible for requesting a review.
 
-For example, when a developer implements the registration or cancellation features, another team member should review the code, check the related requirements, and verify that the tests are meaningful before the changes are merged.
+2. **Use a review checklist:** Developers will check naming, code readability, requirements, error handling, and relevant tests. The reviewer must confirm that the changes do not break existing functionality.
 
-This practice is suitable for our team because we already use Git and GitHub. We can use GitHub Pull Requests and code review features without needing additional tools.
+3. **Resolve review comments:** The developer must fix important issues or explain why a suggested change is unnecessary. The reviewer confirms that the issues have been addressed before approving the pull request.
 
-## 3. Three Concrete Actions
+The Scrum Master will help the team follow these actions and remind members to complete reviews.
 
-**Action 1: Require Pull Request Reviews**
-- Responsible: All developers and the team leader.
-- Start: Sprint 1, Week 9.
-- Every developer must create a Pull Request before merging changes into the shared branch.
-- At least one other team member must review and approve each Pull Request.
+## How we measure it (metric, target) and when we check
 
-**Action 2: Create a Review Checklist**
-- Responsible: Team leader.
-- Start: Sprint 1, Week 9.
-- Create a checklist covering code correctness, naming conventions, requirement traceability, unit tests, and documentation.
-- Reviewers must use this checklist before approving changes.
+We will measure our progress using the **Peer Review Coverage** metric:
 
-**Action 3: Fix Review Comments**
-- Responsible: The developer who creates the Pull Request.
-- Start: Sprint 1, Week 9.
-- Developers must address important review comments before merging.
-- Reviewers must check that requested changes have been completed.
+Peer Review Coverage = (Number of merged pull requests with at least one approval / Total number of merged pull requests) × 100%
 
-## 4. How We Measure It and When We Check
+Our target is **100% of merged pull requests having at least one approval** during Sprint 1.
 
-We will measure the percentage of merged Pull Requests that receive at least one approval from another team member before merging.
+We will collect the information from GitHub pull requests and review approvals. At the **Sprint 1 retrospective in Week 10**, the team will check the result, discuss any difficulties, and decide whether the review process needs improvement.
 
-**Measurement formula:**
-
-Peer Review Rate = (Merged Pull Requests with at least one approval / Total merged Pull Requests) × 100
-
-**Target:** 100% of merged Pull Requests must receive at least one peer approval before merging.
-
-**Evidence:** GitHub Pull Request history, approval records, and review comments.
-
-**Check time:** Sprint 1 retrospective at the end of Week 10.
-
-During the retrospective, our team will examine the Pull Request history and calculate whether we achieved the target.
-
-If we do not reach 100%, we will discuss the problems and identify improvements for the next sprint.
-
-## Conclusion
-
-Our team has already started using software engineering practices such as version control, documentation, and unit testing. However, we need a more consistent process to improve collaboration and software quality.
-
-By adopting Peer Reviews in Sprint 1, we aim to reduce mistakes, improve communication, and ensure that important changes are checked before becoming part of our project.
+By adopting Peer Reviews, our team expects to find defects earlier, improve collaboration, and build a more consistent software development process for ITC Club Hub.
