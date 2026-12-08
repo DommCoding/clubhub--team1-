@@ -1,4 +1,4 @@
-# Process comparison · clubhub--team1- · Individual scoring
+# Process comparison · trommnea· Individual scoring
 
 Scale: 1 = fits Club Hub badly on this criterion, 5 = fits very well.
 
