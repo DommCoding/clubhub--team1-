@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Hub Prototype</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        section {
+            display: none;
+            max-width: 360px;
+            padding: 20px;
+            border: 1px solid #999;
+            border-radius: 8px;
+            background-color: white;
+            margin: 20px auto;
+        }
+
+        section:target {
+            display: block;
+        }
+
+        body:not(:has(section:target)) #events {
+            display: block;
+        }
+
+        h1, h2 {
+            color: #222;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            color: #0066cc;
+            margin: 8px 0;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        .cancel {
+            background-color: #dc3545;
+        }
+
+        .cancel:hover {
+            background-color: #a71d2a;
+        }
+
+        .full {
+            color: red;
+            font-weight: bold;
+        }
+
+        .success {
+            color: green;
+            font-weight: bold;
+        }
+
+        .event {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- EVENT LIST -->
+    <section id="events">
+        <h1>Upcoming Events</h1>
+
+        <div class="event">
+            <h3>Arduino 101</h3>
+            <p>Thu 15 Oct 17:00</p>
+            <a href="#event-e01" class="button">View Details</a>
+        </div>
+
+        <div class="event">
+            <h3>Hackathon Kickoff</h3>
+            <p class="full">FULL</p>
+            <a href="#event-e02" class="button">View Details</a>
+        </div>
+
+        <a href="#my-registrations">My Registrations</a>
+    </section>
+
+
+    <!-- EVENT DETAIL: ARDUINO -->
+    <section id="event-e01">
+        <h2>Arduino 101</h2>
+
+        <p>Date: Thu 15 Oct 17:00</p>
+        <p>Location: Room F-201</p>
+        <p>Available places: 3</p>
+        <p>Learn the basics of Arduino.</p>
+
+        <a href="#confirm-e01" class="button">
+            Register
+        </a>
+
+        <br>
+        <a href="#events">Back to Events</a>
+    </section>
+
+
+    <!-- EVENT DETAIL: FULL EVENT -->
+    <section id="event-e02">
+        <h2>Hackathon Kickoff</h2>
+
+        <p>Date: To be announced</p>
+        <p>Location: ITC</p>
+        <p class="full">This event is FULL.</p>
+
+        <p>You cannot register because all places are taken.</p>
+
+        <a href="#waiting-list" class="button">
+            Join Waiting List
+        </a>
+
+        <br>
+        <a href="#events">Back to Events</a>
+    </section>
+
+
+    <!-- REGISTRATION CONFIRMATION -->
+    <section id="confirm-e01">
+        <h2>Registration Confirmation</h2>
+
+        <p class="success">
+            Registration Successful!
+        </p>
+
+        <p>You have registered for Arduino 101.</p>
+
+        <a href="#my-registrations" class="button">
+            View My Registrations
+        </a>
+
+        <br>
+        <a href="#events">Back to Events</a>
+    </section>
+
+
+    <!-- MY REGISTRATIONS -->
+    <section id="my-registrations">
+        <h2>My Registrations</h2>
+
+        <div class="event">
+            <h3>Arduino 101</h3>
+            <p>Thu 15 Oct 17:00</p>
+            <p class="success">Registered</p>
+
+            <a href="#cancelled" class="button cancel">
+                Cancel Registration
+            </a>
+        </div>
+
+        <a href="#events">Back to Events</a>
+    </section>
+
+
+    <!-- WAITING LIST -->
+    <section id="waiting-list">
+        <h2>Waiting List</h2>
+
+        <p class="success">
+            You joined the waiting list!
+        </p>
+
+        <p>Hackathon Kickoff</p>
+
+        <a href="#events" class="button">
+            Back to Events
+        </a>
+    </section>
+
+
+    <!-- CANCEL CONFIRMATION -->
+    <section id="cancelled">
+        <h2>Registration Cancelled</h2>
+
+        <p class="success">
+            Your registration has been cancelled.
+        </p>
+
+        <a href="#events" class="button">
+            Back to Events
+        </a>
+    </section>
+
+</body>
+</html>
