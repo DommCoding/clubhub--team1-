@@ -1,0 +1,16 @@
+id,title,role,moscow,points,value,sprint,fr_ids,issue
+US-01,Register a new club,Club leader,Must,3,5,1,FR-01 FR-02,#1
+US-02,Approve or reject a pending club,Administrator,Must,2,5,1,FR-03,#2
+US-03,Publish a club event,Club leader,Must,3,5,1,FR-04 FR-05,#3
+US-04,Browse upcoming club events,Student,Must,3,5,1,FR-06,#4
+US-05,Register for an available event,Student,Must,5,5,1,FR-07 FR-08 FR-09 FR-10,#5
+US-06,Cancel an event registration before deadline,Student,Must,3,4,2,FR-12 FR-13,#6
+US-07,Check registered students in at the door,Organiser,Must,5,5,2,FR-15 FR-16,#7
+US-08,View post-event attendance summary,Club leader,Must,2,4,2,FR-17,#8
+US-09,Join waiting list for a full event,Student,Should,5,4,2,FR-11,
+US-10,Receive 24-hour event reminder,Student,Should,3,3,2,FR-14,
+US-11,Generate monthly cross-club activity report,Administrator,Should,5,3,2,FR-18,
+US-12,Export event attendance list to CSV,Organiser,Could,2,2,,FR-17,
+US-13,Filter upcoming events by club name,Student,Could,3,2,,FR-06,
+US-14,Send in-app chat messages to event attendees,Club leader,Won't,8,1,,,
+US-15,Collect online ticket payments for paid events,Club leader,Won't,13,1,,,
