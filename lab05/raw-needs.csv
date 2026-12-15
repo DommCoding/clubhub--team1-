@@ -1,0 +1,16 @@
+id,stakeholder,need,source,type_guess,notes
+N-01,Student,"Browse upcoming events from all approved clubs in one place",Brief,F,
+N-02,Student,"Register for an event if seats are still available",Brief,F,
+N-03,Student,"Cancel a registration at least 24 hours before the event starts",Brief,F,
+N-04,Student,"Receive a reminder before a registered event starts",Brief,F,
+N-05,Student,"Join a waiting list when an event reaches capacity",Brief,F,Should feature per brief
+N-06,Club leader,"Submit a new club for Student Affairs approval",Brief,F,
+N-07,Club leader,"Publish an event with title, date/time, location, capacity, and description",Q4,F,Only if club is Approved
+N-08,Club leader,"See final attendance counts after an event finishes",Q8,F,
+N-09,Organiser,"Check registered students in at the door",Q6,F,
+N-10,Organiser,"Complete each door check-in in about 1 second",Q11,NF,Quantified from 'quick' in Q11
+N-11,Organiser,"Continue checking students in even if hall Wi-Fi drops",Q10,NF,
+N-12,Organiser,"Access every registered student's phone number to call no-shows",Q7,F,Conflicts with Lab-03 optional phone rule
+N-13,Organiser,"View the attendee list only for events my club organises",Q7,NF,Matches Lab-03 privacy rule
+N-14,Administrator,"Approve or reject pending club registrations",Brief,F,
+N-15,Administrator,"View a monthly activity report across all clubs",Brief,F,
