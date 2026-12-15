@@ -10,8 +10,8 @@
 | `lab05/conflicts.md ` | 2 | new | Keo Maknioddom |
 | `lab05/user-stories.md` | 3 | new | Chea Sovannareach |
 | `lab05/use-case-register.md` | 3 | new | Keo Maknioddom |
-| `lab05/srs.md` | 4 | new | Techsamnang Monyrak |
-| `lab05/srs-review.md` | 4 | new | Tim Rommnea |
+| `lab05/srs.md` | 4 | new | Techsamnang Monyrak (Lead) & everyone |
+| `lab05/srs-review.md` | 4 | new | Partner team |
 | `lab05/backlog.csv` | 5 | new | Techsamnang Monyrak |
 | `lab05/traceability.csv` | 5 | new | Techsamnang Monyrak |
 | `lab05/README.md` | 5 | new | Tim Rommnea |
