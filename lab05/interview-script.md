@@ -1,13 +1,14 @@
 # Interview script · ITC Club Hub
-Version 0.1 · 2026-12-09 · Team <Your Team Name>
+Version 0.1 · 2026-12-16 · clubhub--team1-
 
 Client role(s): Club President, Organiser
+
 Goals:
 1. Understand how clubs currently publish events and manage capacity.
 2. Identify bottlenecks and failure modes during check-in at the door.
 3. Clarify personal data needs and offline/performance expectations.
 
-Interviewer: <Product Owner Name> · Notes: <Member Name> · Time: <Member Name>
+Interviewer: Techsamnang Monyrak · Notes: Keo Maknioddom· Time: Chea Sovannareach
 
 ## Opening (2 min)
 - Thank the client for their time, explain that we are gathering requirements for ITC Club Hub, and ask permission to take notes.
@@ -26,9 +27,9 @@ Interviewer: <Product Owner Name> · Notes: <Member Name> · Time: <Member Name>
 8. What happens if an event reaches capacity—how would a waiting list work for you?
 
 ## Probing (3 min)
-9. What devices will organisers use at the door, and what happens if the hall Wi-Fi drops mid-check-in? *(Quality: reliability/compatibility)*
-10. How fast does a single student check-in need to be so a queue doesn't form? *(Quality: performance)*
-11. If a student wants to cancel, what is the latest fair cutoff time before the event starts?
+9. What devices do your organisers typically use for event check-in, and how would they manage check-ins if the Wi-Fi connection was unavailable? *(Quality: reliability/compatibility)*
+10. What would be an acceptable check-in time for each student to ensure the registration process runs smoothly? *(Quality: performance)*
+11. What should be the latest time students can cancel their registration before an event begins?
 - *Live probing rule:* Whenever the client uses vague words like **"quick"**, **"many"**, **"soon"**, or **"large"**, immediately ask: *"Can you put a specific number on that?"*
 
 ## Wrap-up (2 min)
