@@ -1,0 +1,26 @@
+req_id,source,story_ids,design_element,test_name,status
+FR-01,N-06,US-01,TBD (Lab-06),ClubService_CreatesPendingClub,planned
+FR-02,Brief,US-01,TBD (Lab-06),ClubService_RejectsDuplicateClubName,planned
+FR-03,N-14,US-02,TBD (Lab-06),ClubService_ApprovesAndRejectsPendingClub,planned
+FR-04,N-07,US-03,TBD (Lab-06),EventService_PublishesEventForApprovedClub,planned
+FR-05,Brief,US-03,TBD (Lab-06),EventService_RejectsEventForUnapprovedClub,planned
+FR-06,N-01,US-04 US-13,TBD (Lab-06),EventService_ListsUpcomingApprovedEvents,planned
+FR-07,N-02,US-05,TBD (Lab-06),RegistrationService_RegistersStudentWhenSeatsAvailable,planned
+FR-08,Brief,US-05,TBD (Lab-06),RegistrationService_RejectsPastEventRegistration,planned
+FR-09,Brief,US-05,TBD (Lab-06),RegistrationService_RejectsDuplicateRegistration,planned
+FR-10,Brief,US-05,TBD (Lab-06),RegistrationService_RejectsWhenEventFull,planned
+FR-11,N-05,US-09,TBD (Lab-06),RegistrationService_AddsStudentToWaitlistWhenFull,planned
+FR-12,N-03,US-06,TBD (Lab-06),RegistrationService_CancelsBefore24HourDeadline,planned
+FR-13,Brief,US-06,TBD (Lab-06),RegistrationService_RejectsCancellationWithin24Hours,planned
+FR-14,N-04,US-10,TBD (Lab-06),ReminderService_Generates24HourReminders,planned
+FR-15,N-09,US-07,TBD (Lab-06),RegistrationService_ChecksInRegisteredStudent,planned
+FR-16,Brief,US-07,TBD (Lab-06),RegistrationService_RejectsCheckInForUnregisteredStudent,planned
+FR-17,N-08,US-08 US-12,TBD (Lab-06),AttendanceService_ComputesEventAttendanceCounts,planned
+FR-18,N-15,US-11,TBD (Lab-06),ReportService_GeneratesMonthlyActivityReport,planned
+NFR-01,Lab-02 S2,US-05,TBD (Lab-06),UsabilityCheck_FirstTimeRegistrationUnder60s,planned
+NFR-02,Lab-02 S1,US-07,TBD (Lab-06),RegistrationService_ChecksIn100StudentsWithin10Min,planned
+NFR-03,Lab-02 S3,US-05 US-07,TBD (Lab-06),StorageService_PreservesDataOnInterruptedWrite,planned
+NFR-04,Lab-03 phone,US-05,TBD (Lab-06),StudentModel_AllowsOptionalPhoneNumber,planned
+NFR-05,Lab-03 access,US-07 US-08,TBD (Lab-06),AttendanceService_RestrictsOrganiserToOwnClub,planned
+NFR-06,Lab-03 retention,US-08,TBD (Lab-06),RetentionService_PurgesExpiredAttendanceRecords,planned
+NFR-07,Brief,US-01 US-05,TBD (Lab-06),BuildCheck_CompilesCpp20AndPassesGoogleTest,planned
