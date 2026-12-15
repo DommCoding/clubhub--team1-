@@ -1,0 +1,15 @@
+flowchart TD
+  S([Start · Week 4 PDR-001 Accepted]) --> REQ[Elicitation and SRS · Weeks 5-6 · PO and whole team]
+  REQ --> MOD[UML Domain Modelling · Week 7 · Tech Lead and Developers]
+  MOD --> CP1{Checkpoint 1 Review · Week 8 · Client and Team}
+  CP1 -- changes needed --> REQ
+  CP1 -- approved --> B[(Product Backlog · PO)]
+  B --> P[Sprint Planning · Mon Wk 9 or Wk 11 · Whole Team]
+  P --> D[Develop and Test · 2 Weeks · Developers and QA]
+  D --> R[Sprint Review and Demo · Fri Wk 10 or Wk 12 · Client and PO]
+  R --> RE[Retrospective · Fri Wk 10 or Wk 12 · Scrum Master]
+  RE --> Q{Another sprint?}
+  Q -- yes --> P
+  Q -- no --> H[Hardening and Bug Fixes · Week 13 · Whole Team]
+  H --> SUB([Submission and Final Demo · Week 14 · Whole Team])
+  R -. new or changed stories .-> B
