@@ -1,5 +1,5 @@
 # Interview script · ITC Club Hub
-Version 0.1 · 2026-12-16 · Team <Your Team Name>
+Version 0.1 · 2026-12-16 · Team <clubhub--team1->
 
 Client role(s): Club president, Organiser
 
