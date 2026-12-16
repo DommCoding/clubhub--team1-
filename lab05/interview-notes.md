@@ -2,7 +2,7 @@
 Version 0.1 · 2026-12-16 · Team <clubhub--team1->
 
 Client role(s): Club president, Organiser  
-Interviewer: Techsamnang Monyrak · Notes: Tim Rommnea · Time: Keo Maknioddom
+Interviewer: Techsamnang Monyrak · Notes: Tim Rommnea · Time: Pres Samchara
 
 ---
 
