@@ -8,7 +8,7 @@ Goals:
 2. Identify exact speed, device, and offline/Wi-Fi constraints during door check-in.
 3. Clarify what student personal data is actually needed at the door and for post-event follow-ups.
 
-Interviewer: <Product Techsamnang Monyrak> · Notes: <Tim Rommnea> · Time: <Keo Maknioddom>
+Interviewer: <Product Techsamnang Monyrak> · Notes: <Tim Rommnea> · Time: <Pres Samchara>
 
 ## Opening (2 min)
 - Thank the client for their time, explain that we are gathering requirements for ITC Club Hub, and ask permission to take detailed notes.
