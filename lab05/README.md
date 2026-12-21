@@ -4,14 +4,14 @@
 | File | Task | Status | Main Author |
 | :--- | :--- | :--- | :--- |
 | `lab05/interview-script.md` | 1 | new | Techsamnang Monyrak |
-| `lab05/interview-notes.md` | 1 | new | Techsamnang Monyrak |
-| `lab05/raw-needs.csv` | 1 | new | Techsamnang Monyrak |
-| `lab05/requirements.md` | 2 | new | Chea Sovannareach |
+| `lab05/interview-notes.md` | 1 | new | Tim Rommnea |
+| `lab05/raw-needs.csv` | 1 | new | Tim Rommnea |
+| `lab05/requirements.md` | 2 | new | Keo Maknioddom |
 | `lab05/conflicts.md ` | 2 | new | Keo Maknioddom |
 | `lab05/user-stories.md` | 3 | new | Chea Sovannareach |
-| `lab05/use-case-register.md` | 3 | new | Keo Maknioddom |
+| `lab05/use-case-register.md` | 3 | new | Chea Sovannareach |
 | `lab05/srs.md` | 4 | new | Techsamnang Monyrak (Lead) & everyone |
-| `lab05/srs-review.md` | 4 | new | Partner team |
+| `lab05/srs-review.md` | 4 | new | Tim Rommnea |
 | `lab05/backlog.csv` | 5 | new | Techsamnang Monyrak |
 | `lab05/traceability.csv` | 5 | new | Techsamnang Monyrak |
 | `lab05/README.md` | 5 | new | Tim Rommnea |
