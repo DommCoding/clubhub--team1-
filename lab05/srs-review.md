@@ -15,3 +15,16 @@
 | 8 | Every NFR has a measure and a load or condition | Yes | Most NFRs include measurable targets and conditions. For example, NFR-02 specifies a confirmation time of one second for 95% of scans under 200 arrivals in 10 minutes. However, NFR-10 and NFR-11 do not specify quantitative acceptance criteria or test conditions. |
 | 9 | Each personal data field has visibility and retention | Yes | Section 3.6 provides a personal data table specifying visibility, retention and deletion rules for each field. It also identifies data that must not be collected, such as national ID, home address and GPA. |
 | 10 | Scope lists what is out of scope | Yes | Section 1.2 clearly identifies out-of-scope features, including payments, chat, room booking, native mobile applications and a production database. |
+
+## 2. Detailed Findings
+
+| ID | Location | Characteristic | Finding | Suggestion | Severity |
+|---|---|---|---|---|---|
+| R-01 | 3.2 FR-01 | Unambiguous | The term "upcoming events" does not define the exact time boundary. | Define the time boundary for upcoming events. | Minor |
+| R-02 | 3.2 FR-09 | Singular | The requirement combines club creation and member-list requirements. | Split the requirement into two separate requirements. | Minor |
+| R-03 | 3.2 FR-10 | Singular | The requirement combines club approval/rejection with recording a rejection reason. | Separate the approval decision from rejection-reason recording. | Minor |
+| R-04 | 3.2 FR-17 | Complete | The requirement does not explain what happens when a registered participant cancels and a place becomes available. | Define how the first person on the waiting list is handled. | Major |
+| R-05 | 3.2 FR-31, 3.6 NFR-07 | Consistent | FR-31 requires organisers to see student email addresses, while NFR-07 specifies that only student IDs are stored. | Clarify whether student email addresses should be collected and stored. | Major |
+| R-06 | 3.2 FR-12, 3.6 NFR-09 | Complete | FR-12 requires reminders for registered students but does not explicitly explain how reminders follow the email-consent condition in NFR-09. | Specify how reminders respect the email-consent requirement. | Major |
+| R-07 | 3.3 NFR-03, 3.7 CON-04 | Feasible | NFR-03 requires mobile interaction, but CON-04 states that the PWA is modelled only and release 1 provides a CLI. | Clarify whether this requirement applies to a future PWA or the current CLI. | Major |
+| R-08 | 3.5 NFR-01 | Unambiguous | The phrase "about 1,500 requests" does not establish an exact testing target. | Specify an exact load, such as 1,500 registration requests within 10 minutes. | Minor |
