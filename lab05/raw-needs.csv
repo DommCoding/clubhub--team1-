@@ -1,0 +1,16 @@
+id,stakeholder,need,source,type_guess,notes
+N-01,Organiser,"Announce upcoming events to students through an accessible platform",Q2,F,Currently uses Facebook
+N-02,Organiser,"Record students who register for an event",Q2,F,Students currently contact organisers to register
+N-03,Organiser,"Know how many participants have registered and actually attended",Q3;Q8,F,Some registered students do not show up while others arrive without registering
+N-04,Organiser,"Enter event details including topic date time duration and maximum participant capacity",Q4,F,
+N-05,Organiser,"Update event schedules when unexpected delays occur",Q4,F,Event schedules may change at the last minute
+N-06,Organiser,"Manage event capacity when the number of participants exceeds available seats",Q5,F,May need additional chairs or ask guests to attend the next event
+N-07,Organiser,"Identify participants during check-in using their personal information",Q6;Q7,F,Name phone number email and student ID
+N-08,Organiser,"Record the total number of student participants and external guests",Q8,F,Needs separate attendance counts
+N-09,Organiser,"Prepare reports about event attendance problems and participant feedback",Q8,F,Includes missing items and guest feedback
+N-10,Organiser,"Perform check-in using available mobile phones tablets or laptops",Q9,NF,These are the devices commonly available
+N-11,Organiser,"Continue recording attendance when the hall Wi-Fi connection is unavailable",Q10,NF,Currently uses paper as a backup
+N-12,Organiser,"Complete each participant check-in within 10 seconds",Q11;Q12,NF,Client specified at most 10 seconds per participant
+N-13,Organiser,"Assign responsibility for event facilitation and handling participant inquiries",Q13,F,Client mentioned facilitators and inquiry responsibilities
+N-14,Participant/Guest,"Submit questions inquiries and feedback about an event",Q13,F,Currently may ask or provide feedback at the registration counter
+N-15,Participant/Guest,"Report missing personal belongings to event organisers",Q13,F,Example given was a lost phone

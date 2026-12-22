@@ -1,0 +1,17 @@
+id,title,role,moscow,points,value,sprint,fr_ids,issue
+US-01,Register a new club,Club Leader,Must,3,5,1,FR-09 FR-23,TBD
+US-02,Approve or reject a pending club,Administrator,Must,3,5,1,FR-10,TBD
+US-03,Publish an event for an approved club,Club Leader,Must,3,5,1,FR-08 FR-11 FR-22,TBD
+US-04,Browse published upcoming events,Student,Must,2,5,1,FR-01 FR-22,TBD
+US-05,Register for an upcoming event,Student,Must,3,5,1,FR-02,TBD
+US-06,Provide an optional phone number during registration,Student,Could,3,2,2,,
+US-07,Prevent duplicate event registration,Student,Must,2,5,1,FR-04,TBD
+US-08,Prevent registration when an event is full,Organiser,Must,2,5,1,FR-03,TBD
+US-09,Join a waiting list when an event is full,Student,Should,5,4,2,FR-17,
+US-10,Reject registration for past events,Student,Must,2,5,1,FR-05,TBD
+US-11,Cancel registration up to 24 hours before an event,Student,Must,3,5,2,FR-06 FR-07,TBD
+US-12,Receive a reminder 24 hours before an event,Student,Should,3,4,2,FR-12,
+US-13,Check in registered students,Organiser,Must,3,5,2,FR-13,TBD
+US-14,Reject invalid or duplicate check-ins,Organiser,Must,2,5,2,FR-14 FR-35,TBD
+US-15,View attendance summary for an event,Organiser,Should,3,4,2,FR-15,
+US-16,View monthly activity reports across clubs,Administrator,Should,5,4,2,FR-16,
