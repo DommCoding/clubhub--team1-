@@ -4,7 +4,7 @@ Structure adapted from ISO/IEC/IEEE 29148:2018
 | Version | Date | Author | Change |
 |---------|------|--------|--------|
 | 0.1 | 2026-12-16 | Techsamnang Monyrak | First draft from requirements.md |
-| 1.0 | 2026-12-16 | Team <clubhub--team1-> | Baseline after partner peer review |
+| 1.0 | 2026-12-16 | clubhub--team1- | Baseline after partner peer review |
 
 ---
 
