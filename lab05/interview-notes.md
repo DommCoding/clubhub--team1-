@@ -90,7 +90,11 @@ Last-minute changes may include:
 For example, if 20 students arrive at the same time and each check-in takes one minute, the entire process would take approximately 20 minutes.
 
 ### Q12 · Quantified adjectives (catch at least 2 during the interview)
-- **Adjective 1:** "<fast>" → **Follow-up asked:** "<How many seconds per student is quick enough so a line does not form>" → **Client number:** "<10 seconds>"
+- **Adjective 1:** fast 
+
+→ **Follow-up asked:** How many seconds per student is quick enough so a line does not form?
+
+→ **Client number:** 10 seconds
 
 ---
 
@@ -109,8 +113,7 @@ For example, if 20 students arrive at the same time and each check-in takes one 
 ### Top 3 needs confirmed with client
 1. checking students in at the door in under 10 second
 2. keeping check-in working even if the hall Wi-Fi drops, u write the student name on a paper
-3. seeing an accurate attendance count right after the event. Does that sound right?"
-4. 
+3. seeing an accurate attendance count right after the event. Does that sound right?
 ---
 
 ## Open questions (sent after interview via <GitHub issue #X / team channel>)
