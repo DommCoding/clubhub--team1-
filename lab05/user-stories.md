@@ -141,10 +141,10 @@ Scenario: Last available seat can still be registered
   And remaining capacity becomes 0
 ```  
 ### US-09 · Join waiting list when event is full
-```gherkin
 As a student I want to join a waiting list when an event is full
 so that I have a chance to attend if a registered student cancels.
 Priority: TBD · Source: FR-16 · Size: TBD
+```gherkin
 Scenario: Student added to waiting list
   Given "Arduino 101" is at full capacity with 30 Registered students
   When student "S-131" requests to join the waiting list for "Arduino 101"
