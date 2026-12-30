@@ -1,0 +1,39 @@
+@startuml
+title Register for an event
+actor "Student" as E1
+participant "CLI" as E2
+participant "RegistrationService" as E3
+participant "EventRepository" as E4
+participant "RegistrationRepository" as E5
+E2 -> E3 : registerStudent('e20230001',12,now)
+activate E3
+E3 -> E4 : findByld(12)
+activate E4
+deactivate E4
+E1 -> E2 : register 12
+activate E2
+E3 -> E5 : findActive(Student, eventid)
+activate E5
+E5 --> E3 : Registration/none
+deactivate E5
+E3 -> E5 : countActive(eventid)
+activate E5
+E5 --> E3 : active count
+deactivate E5
+alt [Already registered]
+  E3 --> E2 : throw RegistrationError
+  E2 --> E1 : You are already registered
+else [Event is full]
+  E3 --> E2 : throw registationError('Event is at full capacity')
+  E2 --> E1 : Event is at full capacity
+else [else]
+  E3 -> E5 : save(Registation)
+  activate E5
+  E5 --> E3 : Registration
+  deactivate E5
+  E3 --> E2 : Registation comfirmed
+  deactivate E3
+  deactivate E2
+  E2 --> E1 : Registation successful
+end
+@enduml
