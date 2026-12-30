@@ -1,0 +1,36 @@
+@startuml
+title Check-in at the door. (copy)
+state "Organiser" as E1 {
+  state E5 <<choice>>
+  state "Scan / look up student" as E7
+  state E15 <<end>>
+}
+state "Student" as E2 {
+  state E4 <<start>>
+  state "Present QR / ID" as E6
+}
+state "Club Hub" as E3 {
+  state E8 <<choice>>
+  state E9 <<fork>>
+  state "Mark registration CheckedIn" as E10
+  state "Update attendance count" as E11
+  state E12 <<join>>
+  state E13 <<end>>
+  state E14 <<end>>
+  ' E14: a flow final node (this flow ends, the activity goes on)
+}
+E5 --> E15 : [no]
+E6 --> E7
+E8 --> E9 : [no]
+E7 --> E5
+E9 --> E10
+E10 --> E12
+E12 --> E13
+E4 --> E6
+E5 --> E8 : [yes]
+E11 --> E12
+E8 --> E14 : [yes]
+E9 --> E11
+note left of E5 : Registered for this event?
+note left of E8 : already checked in?
+@enduml
