@@ -9,18 +9,19 @@ Club::Club(int id, std::string name, std::string description, ClubStatus status)
     : id_(id),
       name_(std::move(name)),
       description_(std::move(description)),
-      status_(status) {}
+      status_(status) {
+}
 
 void Club::approve() {
     status_ = ClubStatus::Approved;
 }
 
-void Club::publish(const Event& e) {
-    // BR-05: only approved clubs can publish events
+void Club::publish(Event event) {
     if (status_ != ClubStatus::Approved) {
-        throw std::logic_error("Only approved clubs can publish events (BR-05).");
+        throw std::logic_error("Only approved clubs can publish events.");
     }
-    events_.push_back(e);
+
+    events_.push_back(std::move(event));
 }
 
-} // namespace clubhub
+}
