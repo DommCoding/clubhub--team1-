@@ -1,0 +1,55 @@
+@startuml
+title Monthly Report - Class Diagram
+
+interface EventRepository {
+    +findByMonth(yearMonth: YearMonth): List<Event>
+}
+
+interface RegistrationRepository {
+    +findByEvent(eventId: int): List<Registration>
+}
+
+class ReportService {
+    -eventRepository: EventRepository
+    -registrationRepository: RegistrationRepository
+    +monthlyReport(yearMonth: YearMonth): MonthlyReport
+}
+
+class MonthlyReport {
+    -yearMonth: YearMonth
+    -activities: List<ClubActivity>
+    +getActivities(): List<ClubActivity>
+}
+
+class ClubActivity {
+    -clubId: int
+    -clubName: String
+    -eventsHeld: int
+    -registrations: int
+    -checkIns: int
+    -attendanceRate: double
+}
+
+class Event {
+    -eventId: int
+    -clubId: int
+    -startDate: Date
+}
+
+class Registration {
+    -registrationId: int
+    -eventId: int
+    -status: String
+    -checkedIn: boolean
+}
+
+ReportService --> EventRepository : uses
+ReportService --> RegistrationRepository : uses
+
+ReportService --> MonthlyReport : creates
+MonthlyReport "1" *-- "0..*" ClubActivity : contains
+
+EventRepository ..> Event : returns
+RegistrationRepository ..> Registration : returns
+
+@enduml

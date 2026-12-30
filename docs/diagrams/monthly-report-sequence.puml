@@ -1,0 +1,29 @@
+@startuml
+title Monthly Activity Report - Sequence Diagram
+
+actor Administrator
+participant CLI
+participant "ReportService" as RS
+participant "EventRepository" as ER
+participant "RegistrationRepository" as RR
+
+Administrator -> CLI : Request monthly report(year_month)
+CLI -> RS : monthlyReport(year_month)
+
+RS -> ER : findByMonth(year_month)
+ER --> RS : List<Event>
+
+alt No events this month
+    RS --> CLI : Empty MonthlyReport
+else Events found
+    loop For each event
+        RS -> RR : findByEvent(eventId)
+        RR --> RS : List<Registration>
+        RS -> RS : Calculate registrations,\ncheck-ins and attendance
+    end
+    RS --> CLI : MonthlyReport
+end
+
+CLI --> Administrator : Display monthly activity report
+
+@enduml
