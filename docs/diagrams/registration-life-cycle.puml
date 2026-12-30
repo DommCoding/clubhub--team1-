@@ -1,0 +1,16 @@
+@startuml
+title Registration Life Cycle
+state "Waitlisted" as E1
+state "Cancelled" as E2
+state "check-in" as E3
+state "Registered" as E4
+[*] --> E4 : registered / capacity available
+E4 --> E2 : cancel / >= 24 hours before event
+E1 --> E1 : check-in [rejected]
+E4 --> E4 : Cancel / <24 hours [rejected]
+[*] --> E1 : register / event full
+E2 --> [*]
+E3 --> [*]
+E4 --> E3 : valid check-in
+E1 --> E2 : cancel / >= 24 hours before event
+@enduml
